@@ -1,0 +1,10 @@
+[versions]
+
+koog = "0.5.2"
+ktor = "3.3.2"
+
+
+[libraries]
+
+koog = { module = "ai.koog:koog-agents", version.ref = "koog" }
+ktor = { module = "io.ktor:ktor-client-cio", version.ref = "ktor" }
