@@ -11,13 +11,9 @@ tasks.validatePlugins {
     enableStricterValidation.set(true)
 }
 
-gradlePlugin {
-    plugins {
-        create("generateLocalProperties") {
-            id = "org.delyo.localproperties"
-            implementationClass = "org.delyo.localproperties.GenerateLocalPropertiesPlugin"
-        }
-    }
+val generateLocalProperties: PluginDeclaration by gradlePlugin.plugins.creating {
+    id = "org.delyo.localproperties"
+    implementationClass = "org.delyo.localproperties.GenerateLocalPropertiesPlugin"
 }
 
 publishing {
